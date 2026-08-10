@@ -1,0 +1,2034 @@
+[
+{
+  "model": "sessions.session",
+  "pk": "1f7tlg4njr6a16l4t3iavwm28cy4wec2",
+  "fields": {
+    "session_data": ".eJxVjEEOwiAQRe_C2hCgwgwu3fcMZIahtmpoUtqV8e7apAvd_vfef6lE2zqmrZUlTaIuyqrT78aUH6XuQO5Ub7POc12XifWu6IM23c9SntfD_TsYqY3fOouPxYHPpmA3EDKEIRtrDULE3AVmwS4IQGDv4OydRCAZTHToyAuq9wfhejeP:1wqYvZ:QxIelnN8uM-ZNOBlcsv3gYKljR1tqBVZ9jyOCQXzGoc",
+    "expire_date": "2026-08-16T16:20:41.010Z"
+  }
+},
+{
+  "model": "users.customuser",
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$WNGmhwgy7Ior9IWNM28zF3$l/azGI5Ceh0s2tFsNtVHG8oJIJ04plTohdpCNrrWhHs=",
+    "last_login": "2026-08-02T16:20:41.009Z",
+    "is_superuser": true,
+    "first_name": "",
+    "last_name": "",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-08-02T16:18:32.260Z",
+    "email": "sahel@123gmail.com",
+    "profile_picture": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "users.customuser",
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$7Qp8fAemn7KZaFQCjBTPmI$SzXOjgownOFrNJ8OWsQq3FUNkKbjqpUpdsCKqTnioXs=",
+    "last_login": null,
+    "is_superuser": false,
+    "first_name": "Sahel",
+    "last_name": "Shrestha",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-08-02T16:25:45.740Z",
+    "email": "sahelstha2061@gmail.com",
+    "profile_picture": "profile_pic/spiderman.webp",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "users.customuser",
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$RfI71yZP7jBQHZaKT0vVaS$Aj0BfbfvIiK12f6VzuqvPGxHZukn19IdE3WzKXebctw=",
+    "last_login": null,
+    "is_superuser": false,
+    "first_name": "Xtha",
+    "last_name": "Sahel",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-08-02T16:26:23.651Z",
+    "email": "sahel.xtha@gmail.com",
+    "profile_picture": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "users.customuser",
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$0OAuZRbePy5wzS9IkYHsRu$cSjR6YEyT2w5AMd1d2XMh51WyWwdxTUZ61Ge8BNXyXg=",
+    "last_login": null,
+    "is_superuser": false,
+    "first_name": "Ram",
+    "last_name": "Shrestha",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-08-02T16:27:47.549Z",
+    "email": "ram@gmail.com",
+    "profile_picture": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "users.customuser",
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$Iz1gN55x9ehCHPVidEmFne$kaEfWnSPqMDdMh4uUIHdMI2DCnymLPFprwet26su8t8=",
+    "last_login": null,
+    "is_superuser": false,
+    "first_name": "Shyam",
+    "last_name": "Shrestha",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-08-02T16:28:38.282Z",
+    "email": "shyam@gmail.com",
+    "profile_picture": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "groups.group",
+  "pk": 1,
+  "fields": {
+    "group_name": "Pokhara Trip",
+    "description": "Weekend getaway to Pokhara lakeside",
+    "group_photo": "group_photos/pokhara.webp",
+    "created_by": [
+      "sahelstha2061@gmail.com"
+    ],
+    "created_at": "2026-08-02T16:31:08.313Z",
+    "updated_at": "2026-08-02T16:31:08.313Z"
+  }
+},
+{
+  "model": "groups.group",
+  "pk": 2,
+  "fields": {
+    "group_name": "Flatmates",
+    "description": "Shared apartment expenses - rent, utilities, groceries",
+    "group_photo": "group_photos/appartment.webp",
+    "created_by": [
+      "ram@gmail.com"
+    ],
+    "created_at": "2026-08-02T16:32:36.768Z",
+    "updated_at": "2026-08-02T16:32:36.768Z"
+  }
+},
+{
+  "model": "groups.group",
+  "pk": 3,
+  "fields": {
+    "group_name": "Office Lunch Squad",
+    "description": "Daily lunch orders and coffee runs",
+    "group_photo": "group_photos/pizza.webp",
+    "created_by": [
+      "sahel.xtha@gmail.com"
+    ],
+    "created_at": "2026-08-02T16:33:21.490Z",
+    "updated_at": "2026-08-02T16:50:37.011Z"
+  }
+},
+{
+  "model": "groups.group",
+  "pk": 4,
+  "fields": {
+    "group_name": "Goa Trip",
+    "description": "Beach trip - hotel, food, activities",
+    "group_photo": "group_photos/goa.webp",
+    "created_by": [
+      "shyam@gmail.com"
+    ],
+    "created_at": "2026-08-02T16:34:15.538Z",
+    "updated_at": "2026-08-02T16:34:15.538Z"
+  }
+},
+{
+  "model": "groups.group",
+  "pk": 5,
+  "fields": {
+    "group_name": "Birthday Party Fund",
+    "description": "Pooling money for Ram's surprise birthday party",
+    "group_photo": "group_photos/cake.webp",
+    "created_by": [
+      "sahelstha2061@gmail.com"
+    ],
+    "created_at": "2026-08-02T16:35:27.724Z",
+    "updated_at": "2026-08-02T16:35:27.724Z"
+  }
+},
+{
+  "model": "groups.groupmembers",
+  "pk": 1,
+  "fields": {
+    "group": 1,
+    "user": [
+      "sahelstha2061@gmail.com"
+    ],
+    "role": "admin",
+    "joined_at": "2026-08-02T16:31:08.314Z"
+  }
+},
+{
+  "model": "groups.groupmembers",
+  "pk": 2,
+  "fields": {
+    "group": 2,
+    "user": [
+      "ram@gmail.com"
+    ],
+    "role": "admin",
+    "joined_at": "2026-08-02T16:32:36.770Z"
+  }
+},
+{
+  "model": "groups.groupmembers",
+  "pk": 3,
+  "fields": {
+    "group": 3,
+    "user": [
+      "sahel.xtha@gmail.com"
+    ],
+    "role": "admin",
+    "joined_at": "2026-08-02T16:33:21.490Z"
+  }
+},
+{
+  "model": "groups.groupmembers",
+  "pk": 4,
+  "fields": {
+    "group": 4,
+    "user": [
+      "shyam@gmail.com"
+    ],
+    "role": "admin",
+    "joined_at": "2026-08-02T16:34:15.539Z"
+  }
+},
+{
+  "model": "groups.groupmembers",
+  "pk": 5,
+  "fields": {
+    "group": 5,
+    "user": [
+      "sahelstha2061@gmail.com"
+    ],
+    "role": "admin",
+    "joined_at": "2026-08-02T16:35:27.726Z"
+  }
+},
+{
+  "model": "groups.groupmembers",
+  "pk": 6,
+  "fields": {
+    "group": 1,
+    "user": [
+      "sahel.xtha@gmail.com"
+    ],
+    "role": "member",
+    "joined_at": "2026-08-02T16:37:25.964Z"
+  }
+},
+{
+  "model": "groups.groupmembers",
+  "pk": 7,
+  "fields": {
+    "group": 1,
+    "user": [
+      "ram@gmail.com"
+    ],
+    "role": "member",
+    "joined_at": "2026-08-02T16:37:41.390Z"
+  }
+},
+{
+  "model": "groups.groupmembers",
+  "pk": 8,
+  "fields": {
+    "group": 1,
+    "user": [
+      "shyam@gmail.com"
+    ],
+    "role": "member",
+    "joined_at": "2026-08-02T16:37:51.149Z"
+  }
+},
+{
+  "model": "groups.groupmembers",
+  "pk": 9,
+  "fields": {
+    "group": 5,
+    "user": [
+      "sahel.xtha@gmail.com"
+    ],
+    "role": "member",
+    "joined_at": "2026-08-03T00:02:58.463Z"
+  }
+},
+{
+  "model": "groups.groupmembers",
+  "pk": 10,
+  "fields": {
+    "group": 5,
+    "user": [
+      "ram@gmail.com"
+    ],
+    "role": "member",
+    "joined_at": "2026-08-03T00:03:15.424Z"
+  }
+},
+{
+  "model": "groups.groupmembers",
+  "pk": 11,
+  "fields": {
+    "group": 5,
+    "user": [
+      "shyam@gmail.com"
+    ],
+    "role": "member",
+    "joined_at": "2026-08-03T00:03:29.010Z"
+  }
+},
+{
+  "model": "groups.groupmembers",
+  "pk": 12,
+  "fields": {
+    "group": 2,
+    "user": [
+      "sahel.xtha@gmail.com"
+    ],
+    "role": "member",
+    "joined_at": "2026-08-03T00:15:17.588Z"
+  }
+},
+{
+  "model": "groups.groupmembers",
+  "pk": 14,
+  "fields": {
+    "group": 2,
+    "user": [
+      "shyam@gmail.com"
+    ],
+    "role": "member",
+    "joined_at": "2026-08-03T00:15:31.499Z"
+  }
+},
+{
+  "model": "groups.groupmembers",
+  "pk": 15,
+  "fields": {
+    "group": 4,
+    "user": [
+      "sahelstha2061@gmail.com"
+    ],
+    "role": "member",
+    "joined_at": "2026-08-03T00:35:45.155Z"
+  }
+},
+{
+  "model": "groups.groupmembers",
+  "pk": 16,
+  "fields": {
+    "group": 4,
+    "user": [
+      "ram@gmail.com"
+    ],
+    "role": "member",
+    "joined_at": "2026-08-03T00:35:51.035Z"
+  }
+},
+{
+  "model": "groups.groupmembers",
+  "pk": 17,
+  "fields": {
+    "group": 3,
+    "user": [
+      "sahelstha2061@gmail.com"
+    ],
+    "role": "member",
+    "joined_at": "2026-08-03T04:50:47.021Z"
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 1,
+  "fields": {
+    "category_name": "Food",
+    "created_by": null
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 2,
+  "fields": {
+    "category_name": "Travel",
+    "created_by": null
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 3,
+  "fields": {
+    "category_name": "Rent",
+    "created_by": null
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 4,
+  "fields": {
+    "category_name": "Utilities",
+    "created_by": null
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 5,
+  "fields": {
+    "category_name": "Entertainment",
+    "created_by": null
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 6,
+  "fields": {
+    "category_name": "Shopping",
+    "created_by": null
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 7,
+  "fields": {
+    "category_name": "Other",
+    "created_by": null
+  }
+},
+{
+  "model": "expenses.expense",
+  "pk": 1,
+  "fields": {
+    "group": 1,
+    "description": "Lakeside Hotel - 2 nights",
+    "amount": "8000.00",
+    "category": 3,
+    "paid_by": [
+      "sahel.xtha@gmail.com"
+    ],
+    "created_by": [
+      "sahelstha2061@gmail.com"
+    ],
+    "split_type": "equal",
+    "created_at": "2026-08-02T16:39:31.746Z",
+    "updated_at": "2026-08-02T16:39:31.746Z"
+  }
+},
+{
+  "model": "expenses.expense",
+  "pk": 2,
+  "fields": {
+    "group": 1,
+    "description": "Phewa Lake Boating",
+    "amount": "2000.00",
+    "category": 5,
+    "paid_by": [
+      "ram@gmail.com"
+    ],
+    "created_by": [
+      "ram@gmail.com"
+    ],
+    "split_type": "percentage",
+    "created_at": "2026-08-02T16:40:48.035Z",
+    "updated_at": "2026-08-02T16:40:48.035Z"
+  }
+},
+{
+  "model": "expenses.expense",
+  "pk": 3,
+  "fields": {
+    "group": 1,
+    "description": "Fewa Lakeside Restaurant Dinner",
+    "amount": "3000.00",
+    "category": 1,
+    "paid_by": [
+      "shyam@gmail.com"
+    ],
+    "created_by": [
+      "shyam@gmail.com"
+    ],
+    "split_type": "exact",
+    "created_at": "2026-08-02T16:42:10.718Z",
+    "updated_at": "2026-08-02T16:42:10.718Z"
+  }
+},
+{
+  "model": "expenses.expense",
+  "pk": 4,
+  "fields": {
+    "group": 1,
+    "description": "Taxi to Sarangkot Viewpoint",
+    "amount": "1200.00",
+    "category": 2,
+    "paid_by": [
+      "sahelstha2061@gmail.com"
+    ],
+    "created_by": [
+      "sahelstha2061@gmail.com"
+    ],
+    "split_type": "equal",
+    "created_at": "2026-08-02T16:43:41.499Z",
+    "updated_at": "2026-08-02T16:43:41.499Z"
+  }
+},
+{
+  "model": "expenses.expense",
+  "pk": 5,
+  "fields": {
+    "group": 1,
+    "description": "Souvenir shopping",
+    "amount": "1500.00",
+    "category": 6,
+    "paid_by": [
+      "sahel.xtha@gmail.com"
+    ],
+    "created_by": [
+      "sahelstha2061@gmail.com"
+    ],
+    "split_type": "exact",
+    "created_at": "2026-08-02T16:45:21.870Z",
+    "updated_at": "2026-08-02T16:45:21.870Z"
+  }
+},
+{
+  "model": "expenses.expense",
+  "pk": 6,
+  "fields": {
+    "group": 5,
+    "description": "Cake",
+    "amount": "1600.00",
+    "category": 1,
+    "paid_by": [
+      "sahelstha2061@gmail.com"
+    ],
+    "created_by": [
+      "sahelstha2061@gmail.com"
+    ],
+    "split_type": "equal",
+    "created_at": "2026-08-03T00:04:25.835Z",
+    "updated_at": "2026-08-03T00:04:25.835Z"
+  }
+},
+{
+  "model": "expenses.expense",
+  "pk": 7,
+  "fields": {
+    "group": 5,
+    "description": "Decorations",
+    "amount": "800.00",
+    "category": 1,
+    "paid_by": [
+      "ram@gmail.com"
+    ],
+    "created_by": [
+      "ram@gmail.com"
+    ],
+    "split_type": "equal",
+    "created_at": "2026-08-03T00:05:41.112Z",
+    "updated_at": "2026-08-03T00:05:41.112Z"
+  }
+},
+{
+  "model": "expenses.expense",
+  "pk": 8,
+  "fields": {
+    "group": 5,
+    "description": "Surprise gift for Ram",
+    "amount": "900.00",
+    "category": 7,
+    "paid_by": [
+      "sahel.xtha@gmail.com"
+    ],
+    "created_by": [
+      "sahel.xtha@gmail.com"
+    ],
+    "split_type": "exact",
+    "created_at": "2026-08-03T00:07:49.374Z",
+    "updated_at": "2026-08-03T00:07:49.374Z"
+  }
+},
+{
+  "model": "expenses.expense",
+  "pk": 9,
+  "fields": {
+    "group": 5,
+    "description": "Venue rental",
+    "amount": "3000.00",
+    "category": 3,
+    "paid_by": [
+      "ram@gmail.com"
+    ],
+    "created_by": [
+      "ram@gmail.com"
+    ],
+    "split_type": "percentage",
+    "created_at": "2026-08-03T00:10:13.111Z",
+    "updated_at": "2026-08-03T00:10:13.111Z"
+  }
+},
+{
+  "model": "expenses.expense",
+  "pk": 10,
+  "fields": {
+    "group": 2,
+    "description": "Monthly rent",
+    "amount": "4500.00",
+    "category": 3,
+    "paid_by": [
+      "sahel.xtha@gmail.com"
+    ],
+    "created_by": [
+      "ram@gmail.com"
+    ],
+    "split_type": "equal",
+    "created_at": "2026-08-03T00:16:44.324Z",
+    "updated_at": "2026-08-03T00:16:44.324Z"
+  }
+},
+{
+  "model": "expenses.expense",
+  "pk": 11,
+  "fields": {
+    "group": 2,
+    "description": "Electricity bill",
+    "amount": "900.00",
+    "category": 4,
+    "paid_by": [
+      "ram@gmail.com"
+    ],
+    "created_by": [
+      "ram@gmail.com"
+    ],
+    "split_type": "equal",
+    "created_at": "2026-08-03T00:17:08.350Z",
+    "updated_at": "2026-08-03T00:17:08.350Z"
+  }
+},
+{
+  "model": "expenses.expense",
+  "pk": 12,
+  "fields": {
+    "group": 2,
+    "description": "Internet + Groceries",
+    "amount": "2000.00",
+    "category": 3,
+    "paid_by": [
+      "shyam@gmail.com"
+    ],
+    "created_by": [
+      "ram@gmail.com"
+    ],
+    "split_type": "exact",
+    "created_at": "2026-08-03T00:18:03.004Z",
+    "updated_at": "2026-08-03T00:18:03.004Z"
+  }
+},
+{
+  "model": "expenses.expense",
+  "pk": 13,
+  "fields": {
+    "group": 2,
+    "description": "Water bill - percentage",
+    "amount": "600.00",
+    "category": 7,
+    "paid_by": [
+      "sahel.xtha@gmail.com"
+    ],
+    "created_by": [
+      "ram@gmail.com"
+    ],
+    "split_type": "percentage",
+    "created_at": "2026-08-03T00:19:42.875Z",
+    "updated_at": "2026-08-03T00:19:42.875Z"
+  }
+},
+{
+  "model": "expenses.expense",
+  "pk": 14,
+  "fields": {
+    "group": 4,
+    "description": "Flight booking",
+    "amount": "10000.00",
+    "category": 2,
+    "paid_by": [
+      "ram@gmail.com"
+    ],
+    "created_by": [
+      "ram@gmail.com"
+    ],
+    "split_type": "equal",
+    "created_at": "2026-08-03T00:37:08.421Z",
+    "updated_at": "2026-08-03T00:37:08.421Z"
+  }
+},
+{
+  "model": "expenses.expense",
+  "pk": 15,
+  "fields": {
+    "group": 4,
+    "description": "Hotel",
+    "amount": "9000.00",
+    "category": 2,
+    "paid_by": [
+      "sahelstha2061@gmail.com"
+    ],
+    "created_by": [
+      "sahelstha2061@gmail.com"
+    ],
+    "split_type": "percentage",
+    "created_at": "2026-08-03T00:39:00.568Z",
+    "updated_at": "2026-08-03T00:39:00.568Z"
+  }
+},
+{
+  "model": "expenses.expense",
+  "pk": 16,
+  "fields": {
+    "group": 4,
+    "description": "Water sports",
+    "amount": "4500.00",
+    "category": 1,
+    "paid_by": [
+      "shyam@gmail.com"
+    ],
+    "created_by": [
+      "shyam@gmail.com"
+    ],
+    "split_type": "exact",
+    "created_at": "2026-08-03T00:40:17.386Z",
+    "updated_at": "2026-08-03T00:40:17.386Z"
+  }
+},
+{
+  "model": "expenses.expense",
+  "pk": 17,
+  "fields": {
+    "group": 4,
+    "description": "Beach dinner",
+    "amount": "2400.00",
+    "category": 1,
+    "paid_by": [
+      "ram@gmail.com"
+    ],
+    "created_by": [
+      "ram@gmail.com"
+    ],
+    "split_type": "equal",
+    "created_at": "2026-08-03T00:48:31.225Z",
+    "updated_at": "2026-08-03T00:48:31.225Z"
+  }
+},
+{
+  "model": "expenses.expense",
+  "pk": 18,
+  "fields": {
+    "group": 4,
+    "description": "Souvenirs",
+    "amount": "1800.00",
+    "category": 1,
+    "paid_by": [
+      "sahelstha2061@gmail.com"
+    ],
+    "created_by": [
+      "sahelstha2061@gmail.com"
+    ],
+    "split_type": "exact",
+    "created_at": "2026-08-03T00:50:53.456Z",
+    "updated_at": "2026-08-03T00:50:53.456Z"
+  }
+},
+{
+  "model": "expenses.expensesplit",
+  "pk": 1,
+  "fields": {
+    "expense": 1,
+    "user": [
+      "sahelstha2061@gmail.com"
+    ],
+    "amount_owed": "2000.00"
+  }
+},
+{
+  "model": "expenses.expensesplit",
+  "pk": 2,
+  "fields": {
+    "expense": 1,
+    "user": [
+      "sahel.xtha@gmail.com"
+    ],
+    "amount_owed": "2000.00"
+  }
+},
+{
+  "model": "expenses.expensesplit",
+  "pk": 3,
+  "fields": {
+    "expense": 1,
+    "user": [
+      "ram@gmail.com"
+    ],
+    "amount_owed": "2000.00"
+  }
+},
+{
+  "model": "expenses.expensesplit",
+  "pk": 4,
+  "fields": {
+    "expense": 1,
+    "user": [
+      "shyam@gmail.com"
+    ],
+    "amount_owed": "2000.00"
+  }
+},
+{
+  "model": "expenses.expensesplit",
+  "pk": 5,
+  "fields": {
+    "expense": 2,
+    "user": [
+      "sahelstha2061@gmail.com"
+    ],
+    "amount_owed": "500.00"
+  }
+},
+{
+  "model": "expenses.expensesplit",
+  "pk": 6,
+  "fields": {
+    "expense": 2,
+    "user": [
+      "sahel.xtha@gmail.com"
+    ],
+    "amount_owed": "500.00"
+  }
+},
+{
+  "model": "expenses.expensesplit",
+  "pk": 7,
+  "fields": {
+    "expense": 2,
+    "user": [
+      "ram@gmail.com"
+    ],
+    "amount_owed": "500.00"
+  }
+},
+{
+  "model": "expenses.expensesplit",
+  "pk": 8,
+  "fields": {
+    "expense": 2,
+    "user": [
+      "shyam@gmail.com"
+    ],
+    "amount_owed": "500.00"
+  }
+},
+{
+  "model": "expenses.expensesplit",
+  "pk": 9,
+  "fields": {
+    "expense": 3,
+    "user": [
+      "sahelstha2061@gmail.com"
+    ],
+    "amount_owed": "1000.00"
+  }
+},
+{
+  "model": "expenses.expensesplit",
+  "pk": 10,
+  "fields": {
+    "expense": 3,
+    "user": [
+      "sahel.xtha@gmail.com"
+    ],
+    "amount_owed": "1000.00"
+  }
+},
+{
+  "model": "expenses.expensesplit",
+  "pk": 11,
+  "fields": {
+    "expense": 3,
+    "user": [
+      "ram@gmail.com"
+    ],
+    "amount_owed": "1000.00"
+  }
+},
+{
+  "model": "expenses.expensesplit",
+  "pk": 12,
+  "fields": {
+    "expense": 4,
+    "user": [
+      "sahelstha2061@gmail.com"
+    ],
+    "amount_owed": "400.00"
+  }
+},
+{
+  "model": "expenses.expensesplit",
+  "pk": 13,
+  "fields": {
+    "expense": 4,
+    "user": [
+      "sahel.xtha@gmail.com"
+    ],
+    "amount_owed": "400.00"
+  }
+},
+{
+  "model": "expenses.expensesplit",
+  "pk": 14,
+  "fields": {
+    "expense": 4,
+    "user": [
+      "ram@gmail.com"
+    ],
+    "amount_owed": "400.00"
+  }
+},
+{
+  "model": "expenses.expensesplit",
+  "pk": 15,
+  "fields": {
+    "expense": 5,
+    "user": [
+      "sahelstha2061@gmail.com"
+    ],
+    "amount_owed": "600.00"
+  }
+},
+{
+  "model": "expenses.expensesplit",
+  "pk": 16,
+  "fields": {
+    "expense": 5,
+    "user": [
+      "ram@gmail.com"
+    ],
+    "amount_owed": "500.00"
+  }
+},
+{
+  "model": "expenses.expensesplit",
+  "pk": 17,
+  "fields": {
+    "expense": 5,
+    "user": [
+      "shyam@gmail.com"
+    ],
+    "amount_owed": "400.00"
+  }
+},
+{
+  "model": "expenses.expensesplit",
+  "pk": 18,
+  "fields": {
+    "expense": 6,
+    "user": [
+      "sahelstha2061@gmail.com"
+    ],
+    "amount_owed": "400.00"
+  }
+},
+{
+  "model": "expenses.expensesplit",
+  "pk": 19,
+  "fields": {
+    "expense": 6,
+    "user": [
+      "sahel.xtha@gmail.com"
+    ],
+    "amount_owed": "400.00"
+  }
+},
+{
+  "model": "expenses.expensesplit",
+  "pk": 20,
+  "fields": {
+    "expense": 6,
+    "user": [
+      "ram@gmail.com"
+    ],
+    "amount_owed": "400.00"
+  }
+},
+{
+  "model": "expenses.expensesplit",
+  "pk": 21,
+  "fields": {
+    "expense": 6,
+    "user": [
+      "shyam@gmail.com"
+    ],
+    "amount_owed": "400.00"
+  }
+},
+{
+  "model": "expenses.expensesplit",
+  "pk": 22,
+  "fields": {
+    "expense": 7,
+    "user": [
+      "sahelstha2061@gmail.com"
+    ],
+    "amount_owed": "200.00"
+  }
+},
+{
+  "model": "expenses.expensesplit",
+  "pk": 23,
+  "fields": {
+    "expense": 7,
+    "user": [
+      "sahel.xtha@gmail.com"
+    ],
+    "amount_owed": "200.00"
+  }
+},
+{
+  "model": "expenses.expensesplit",
+  "pk": 24,
+  "fields": {
+    "expense": 7,
+    "user": [
+      "ram@gmail.com"
+    ],
+    "amount_owed": "200.00"
+  }
+},
+{
+  "model": "expenses.expensesplit",
+  "pk": 25,
+  "fields": {
+    "expense": 7,
+    "user": [
+      "shyam@gmail.com"
+    ],
+    "amount_owed": "200.00"
+  }
+},
+{
+  "model": "expenses.expensesplit",
+  "pk": 26,
+  "fields": {
+    "expense": 8,
+    "user": [
+      "sahelstha2061@gmail.com"
+    ],
+    "amount_owed": "450.00"
+  }
+},
+{
+  "model": "expenses.expensesplit",
+  "pk": 27,
+  "fields": {
+    "expense": 8,
+    "user": [
+      "sahel.xtha@gmail.com"
+    ],
+    "amount_owed": "0.00"
+  }
+},
+{
+  "model": "expenses.expensesplit",
+  "pk": 28,
+  "fields": {
+    "expense": 8,
+    "user": [
+      "shyam@gmail.com"
+    ],
+    "amount_owed": "450.00"
+  }
+},
+{
+  "model": "expenses.expensesplit",
+  "pk": 29,
+  "fields": {
+    "expense": 9,
+    "user": [
+      "sahelstha2061@gmail.com"
+    ],
+    "amount_owed": "1200.00"
+  }
+},
+{
+  "model": "expenses.expensesplit",
+  "pk": 30,
+  "fields": {
+    "expense": 9,
+    "user": [
+      "sahel.xtha@gmail.com"
+    ],
+    "amount_owed": "900.00"
+  }
+},
+{
+  "model": "expenses.expensesplit",
+  "pk": 31,
+  "fields": {
+    "expense": 9,
+    "user": [
+      "ram@gmail.com"
+    ],
+    "amount_owed": "0.00"
+  }
+},
+{
+  "model": "expenses.expensesplit",
+  "pk": 32,
+  "fields": {
+    "expense": 9,
+    "user": [
+      "shyam@gmail.com"
+    ],
+    "amount_owed": "900.00"
+  }
+},
+{
+  "model": "expenses.expensesplit",
+  "pk": 33,
+  "fields": {
+    "expense": 10,
+    "user": [
+      "ram@gmail.com"
+    ],
+    "amount_owed": "1500.00"
+  }
+},
+{
+  "model": "expenses.expensesplit",
+  "pk": 34,
+  "fields": {
+    "expense": 10,
+    "user": [
+      "sahel.xtha@gmail.com"
+    ],
+    "amount_owed": "1500.00"
+  }
+},
+{
+  "model": "expenses.expensesplit",
+  "pk": 35,
+  "fields": {
+    "expense": 10,
+    "user": [
+      "shyam@gmail.com"
+    ],
+    "amount_owed": "1500.00"
+  }
+},
+{
+  "model": "expenses.expensesplit",
+  "pk": 36,
+  "fields": {
+    "expense": 11,
+    "user": [
+      "ram@gmail.com"
+    ],
+    "amount_owed": "300.00"
+  }
+},
+{
+  "model": "expenses.expensesplit",
+  "pk": 37,
+  "fields": {
+    "expense": 11,
+    "user": [
+      "sahel.xtha@gmail.com"
+    ],
+    "amount_owed": "300.00"
+  }
+},
+{
+  "model": "expenses.expensesplit",
+  "pk": 38,
+  "fields": {
+    "expense": 11,
+    "user": [
+      "shyam@gmail.com"
+    ],
+    "amount_owed": "300.00"
+  }
+},
+{
+  "model": "expenses.expensesplit",
+  "pk": 39,
+  "fields": {
+    "expense": 12,
+    "user": [
+      "ram@gmail.com"
+    ],
+    "amount_owed": "900.00"
+  }
+},
+{
+  "model": "expenses.expensesplit",
+  "pk": 40,
+  "fields": {
+    "expense": 12,
+    "user": [
+      "sahel.xtha@gmail.com"
+    ],
+    "amount_owed": "500.00"
+  }
+},
+{
+  "model": "expenses.expensesplit",
+  "pk": 41,
+  "fields": {
+    "expense": 12,
+    "user": [
+      "shyam@gmail.com"
+    ],
+    "amount_owed": "600.00"
+  }
+},
+{
+  "model": "expenses.expensesplit",
+  "pk": 42,
+  "fields": {
+    "expense": 13,
+    "user": [
+      "ram@gmail.com"
+    ],
+    "amount_owed": "240.00"
+  }
+},
+{
+  "model": "expenses.expensesplit",
+  "pk": 43,
+  "fields": {
+    "expense": 13,
+    "user": [
+      "sahel.xtha@gmail.com"
+    ],
+    "amount_owed": "120.00"
+  }
+},
+{
+  "model": "expenses.expensesplit",
+  "pk": 44,
+  "fields": {
+    "expense": 13,
+    "user": [
+      "shyam@gmail.com"
+    ],
+    "amount_owed": "240.00"
+  }
+},
+{
+  "model": "expenses.expensesplit",
+  "pk": 45,
+  "fields": {
+    "expense": 14,
+    "user": [
+      "shyam@gmail.com"
+    ],
+    "amount_owed": "3333.33"
+  }
+},
+{
+  "model": "expenses.expensesplit",
+  "pk": 46,
+  "fields": {
+    "expense": 14,
+    "user": [
+      "sahelstha2061@gmail.com"
+    ],
+    "amount_owed": "3333.33"
+  }
+},
+{
+  "model": "expenses.expensesplit",
+  "pk": 47,
+  "fields": {
+    "expense": 14,
+    "user": [
+      "ram@gmail.com"
+    ],
+    "amount_owed": "3333.34"
+  }
+},
+{
+  "model": "expenses.expensesplit",
+  "pk": 48,
+  "fields": {
+    "expense": 15,
+    "user": [
+      "shyam@gmail.com"
+    ],
+    "amount_owed": "2999.70"
+  }
+},
+{
+  "model": "expenses.expensesplit",
+  "pk": 49,
+  "fields": {
+    "expense": 15,
+    "user": [
+      "sahelstha2061@gmail.com"
+    ],
+    "amount_owed": "2999.70"
+  }
+},
+{
+  "model": "expenses.expensesplit",
+  "pk": 50,
+  "fields": {
+    "expense": 15,
+    "user": [
+      "ram@gmail.com"
+    ],
+    "amount_owed": "3000.60"
+  }
+},
+{
+  "model": "expenses.expensesplit",
+  "pk": 51,
+  "fields": {
+    "expense": 16,
+    "user": [
+      "shyam@gmail.com"
+    ],
+    "amount_owed": "1500.00"
+  }
+},
+{
+  "model": "expenses.expensesplit",
+  "pk": 52,
+  "fields": {
+    "expense": 16,
+    "user": [
+      "sahelstha2061@gmail.com"
+    ],
+    "amount_owed": "1500.00"
+  }
+},
+{
+  "model": "expenses.expensesplit",
+  "pk": 53,
+  "fields": {
+    "expense": 16,
+    "user": [
+      "ram@gmail.com"
+    ],
+    "amount_owed": "1500.00"
+  }
+},
+{
+  "model": "expenses.expensesplit",
+  "pk": 54,
+  "fields": {
+    "expense": 17,
+    "user": [
+      "shyam@gmail.com"
+    ],
+    "amount_owed": "1200.00"
+  }
+},
+{
+  "model": "expenses.expensesplit",
+  "pk": 55,
+  "fields": {
+    "expense": 17,
+    "user": [
+      "sahelstha2061@gmail.com"
+    ],
+    "amount_owed": "1200.00"
+  }
+},
+{
+  "model": "expenses.expensesplit",
+  "pk": 56,
+  "fields": {
+    "expense": 18,
+    "user": [
+      "ram@gmail.com"
+    ],
+    "amount_owed": "1800.00"
+  }
+},
+{
+  "model": "settlement.settlement",
+  "pk": 1,
+  "fields": {
+    "group": 1,
+    "paid_by": [
+      "ram@gmail.com"
+    ],
+    "paid_to": [
+      "sahel.xtha@gmail.com"
+    ],
+    "amount": "1500.00",
+    "settled_at": "2026-08-02T16:46:22.312Z"
+  }
+},
+{
+  "model": "settlement.settlement",
+  "pk": 2,
+  "fields": {
+    "group": 5,
+    "paid_by": [
+      "sahelstha2061@gmail.com"
+    ],
+    "paid_to": [
+      "shyam@gmail.com"
+    ],
+    "amount": "300.00",
+    "settled_at": "2026-08-03T00:11:18.139Z"
+  }
+},
+{
+  "model": "settlement.settlement",
+  "pk": 3,
+  "fields": {
+    "group": 2,
+    "paid_by": [
+      "ram@gmail.com"
+    ],
+    "paid_to": [
+      "sahel.xtha@gmail.com"
+    ],
+    "amount": "1000.00",
+    "settled_at": "2026-08-03T00:20:45.420Z"
+  }
+},
+{
+  "model": "settlement.settlement",
+  "pk": 4,
+  "fields": {
+    "group": 4,
+    "paid_by": [
+      "shyam@gmail.com"
+    ],
+    "paid_to": [
+      "ram@gmail.com"
+    ],
+    "amount": "3000.00",
+    "settled_at": "2026-08-03T00:51:42.783Z"
+  }
+},
+{
+  "model": "settlement.settlement",
+  "pk": 5,
+  "fields": {
+    "group": 4,
+    "paid_by": [
+      "ram@gmail.com"
+    ],
+    "paid_to": [
+      "sahelstha2061@gmail.com"
+    ],
+    "amount": "233.94",
+    "settled_at": "2026-08-03T00:53:42.614Z"
+  }
+},
+{
+  "model": "activity.activity",
+  "pk": 1,
+  "fields": {
+    "user": [
+      "sahelstha2061@gmail.com"
+    ],
+    "group": 1,
+    "action_type": "group_created",
+    "reference_id": 1,
+    "description": "Sahel Shrestha created group 'Pokhara Trip' .",
+    "created_at": "2026-08-02T16:31:08.314Z"
+  }
+},
+{
+  "model": "activity.activity",
+  "pk": 2,
+  "fields": {
+    "user": [
+      "ram@gmail.com"
+    ],
+    "group": 2,
+    "action_type": "group_created",
+    "reference_id": 2,
+    "description": "Ram Shrestha created group 'Flatmates' .",
+    "created_at": "2026-08-02T16:32:36.770Z"
+  }
+},
+{
+  "model": "activity.activity",
+  "pk": 3,
+  "fields": {
+    "user": [
+      "sahel.xtha@gmail.com"
+    ],
+    "group": 3,
+    "action_type": "group_created",
+    "reference_id": 3,
+    "description": "Xtha Sahel created group 'Office Lunch Squad' .",
+    "created_at": "2026-08-02T16:33:21.491Z"
+  }
+},
+{
+  "model": "activity.activity",
+  "pk": 4,
+  "fields": {
+    "user": [
+      "shyam@gmail.com"
+    ],
+    "group": 4,
+    "action_type": "group_created",
+    "reference_id": 4,
+    "description": "Shyam Shrestha created group 'Goa Trip' .",
+    "created_at": "2026-08-02T16:34:15.539Z"
+  }
+},
+{
+  "model": "activity.activity",
+  "pk": 5,
+  "fields": {
+    "user": [
+      "sahelstha2061@gmail.com"
+    ],
+    "group": 5,
+    "action_type": "group_created",
+    "reference_id": 5,
+    "description": "Sahel Shrestha created group 'Birthday Party Fund' .",
+    "created_at": "2026-08-02T16:35:27.726Z"
+  }
+},
+{
+  "model": "activity.activity",
+  "pk": 6,
+  "fields": {
+    "user": [
+      "sahelstha2061@gmail.com"
+    ],
+    "group": 1,
+    "action_type": "member_added",
+    "reference_id": 6,
+    "description": "Sahel Shrestha added Xtha Sahel to the group.",
+    "created_at": "2026-08-02T16:37:25.968Z"
+  }
+},
+{
+  "model": "activity.activity",
+  "pk": 7,
+  "fields": {
+    "user": [
+      "sahelstha2061@gmail.com"
+    ],
+    "group": 1,
+    "action_type": "member_added",
+    "reference_id": 7,
+    "description": "Sahel Shrestha added Ram Shrestha to the group.",
+    "created_at": "2026-08-02T16:37:41.392Z"
+  }
+},
+{
+  "model": "activity.activity",
+  "pk": 8,
+  "fields": {
+    "user": [
+      "sahelstha2061@gmail.com"
+    ],
+    "group": 1,
+    "action_type": "member_added",
+    "reference_id": 8,
+    "description": "Sahel Shrestha added Shyam Shrestha to the group.",
+    "created_at": "2026-08-02T16:37:51.152Z"
+  }
+},
+{
+  "model": "activity.activity",
+  "pk": 9,
+  "fields": {
+    "user": [
+      "sahelstha2061@gmail.com"
+    ],
+    "group": 1,
+    "action_type": "expense_created",
+    "reference_id": 1,
+    "description": "Sahel Shrestha added expense 'Lakeside Hotel - 2 nights': $8000.00",
+    "created_at": "2026-08-02T16:39:31.749Z"
+  }
+},
+{
+  "model": "activity.activity",
+  "pk": 10,
+  "fields": {
+    "user": [
+      "ram@gmail.com"
+    ],
+    "group": 1,
+    "action_type": "expense_created",
+    "reference_id": 2,
+    "description": "Ram Shrestha added expense 'Phewa Lake Boating': $2000.00",
+    "created_at": "2026-08-02T16:40:48.039Z"
+  }
+},
+{
+  "model": "activity.activity",
+  "pk": 11,
+  "fields": {
+    "user": [
+      "shyam@gmail.com"
+    ],
+    "group": 1,
+    "action_type": "expense_created",
+    "reference_id": 3,
+    "description": "Shyam Shrestha added expense 'Fewa Lakeside Restaurant Dinner': $3000.00",
+    "created_at": "2026-08-02T16:42:10.721Z"
+  }
+},
+{
+  "model": "activity.activity",
+  "pk": 12,
+  "fields": {
+    "user": [
+      "sahelstha2061@gmail.com"
+    ],
+    "group": 1,
+    "action_type": "expense_created",
+    "reference_id": 4,
+    "description": "Sahel Shrestha added expense 'Taxi to Sarangkot Viewpoint': $1200.00",
+    "created_at": "2026-08-02T16:43:41.504Z"
+  }
+},
+{
+  "model": "activity.activity",
+  "pk": 13,
+  "fields": {
+    "user": [
+      "sahelstha2061@gmail.com"
+    ],
+    "group": 1,
+    "action_type": "expense_created",
+    "reference_id": 5,
+    "description": "Sahel Shrestha added expense 'Souvenir shopping': $1500.00",
+    "created_at": "2026-08-02T16:45:21.874Z"
+  }
+},
+{
+  "model": "activity.activity",
+  "pk": 14,
+  "fields": {
+    "user": [
+      "ram@gmail.com"
+    ],
+    "group": 1,
+    "action_type": "settlement_record",
+    "reference_id": 1,
+    "description": "Ram Shrestha paid to 'Xtha Sahel': $1500.00",
+    "created_at": "2026-08-02T16:46:22.316Z"
+  }
+},
+{
+  "model": "activity.activity",
+  "pk": 15,
+  "fields": {
+    "user": [
+      "sahel.xtha@gmail.com"
+    ],
+    "group": 3,
+    "action_type": "group_update",
+    "reference_id": 3,
+    "description": "Xtha Sahel updated group.",
+    "created_at": "2026-08-02T16:50:37.012Z"
+  }
+},
+{
+  "model": "activity.activity",
+  "pk": 16,
+  "fields": {
+    "user": [
+      "sahelstha2061@gmail.com"
+    ],
+    "group": 5,
+    "action_type": "member_added",
+    "reference_id": 9,
+    "description": "Sahel Shrestha added Xtha Sahel to the group.",
+    "created_at": "2026-08-03T00:02:58.464Z"
+  }
+},
+{
+  "model": "activity.activity",
+  "pk": 17,
+  "fields": {
+    "user": [
+      "sahelstha2061@gmail.com"
+    ],
+    "group": 5,
+    "action_type": "member_added",
+    "reference_id": 10,
+    "description": "Sahel Shrestha added Ram Shrestha to the group.",
+    "created_at": "2026-08-03T00:03:15.426Z"
+  }
+},
+{
+  "model": "activity.activity",
+  "pk": 18,
+  "fields": {
+    "user": [
+      "sahelstha2061@gmail.com"
+    ],
+    "group": 5,
+    "action_type": "member_added",
+    "reference_id": 11,
+    "description": "Sahel Shrestha added Shyam Shrestha to the group.",
+    "created_at": "2026-08-03T00:03:29.012Z"
+  }
+},
+{
+  "model": "activity.activity",
+  "pk": 19,
+  "fields": {
+    "user": [
+      "sahelstha2061@gmail.com"
+    ],
+    "group": 5,
+    "action_type": "expense_created",
+    "reference_id": 6,
+    "description": "Sahel Shrestha added expense 'Cake': $1600.00",
+    "created_at": "2026-08-03T00:04:25.839Z"
+  }
+},
+{
+  "model": "activity.activity",
+  "pk": 20,
+  "fields": {
+    "user": [
+      "ram@gmail.com"
+    ],
+    "group": 5,
+    "action_type": "expense_created",
+    "reference_id": 7,
+    "description": "Ram Shrestha added expense 'Decorations': $800.00",
+    "created_at": "2026-08-03T00:05:41.116Z"
+  }
+},
+{
+  "model": "activity.activity",
+  "pk": 21,
+  "fields": {
+    "user": [
+      "sahel.xtha@gmail.com"
+    ],
+    "group": 5,
+    "action_type": "expense_created",
+    "reference_id": 8,
+    "description": "Xtha Sahel added expense 'Surprise gift for Ram': $900.00",
+    "created_at": "2026-08-03T00:07:49.379Z"
+  }
+},
+{
+  "model": "activity.activity",
+  "pk": 22,
+  "fields": {
+    "user": [
+      "ram@gmail.com"
+    ],
+    "group": 5,
+    "action_type": "expense_created",
+    "reference_id": 9,
+    "description": "Ram Shrestha added expense 'Venue rental': $3000.00",
+    "created_at": "2026-08-03T00:10:13.114Z"
+  }
+},
+{
+  "model": "activity.activity",
+  "pk": 23,
+  "fields": {
+    "user": [
+      "sahelstha2061@gmail.com"
+    ],
+    "group": 5,
+    "action_type": "settlement_record",
+    "reference_id": 2,
+    "description": "Sahel Shrestha paid to 'Shyam Shrestha': $300.00",
+    "created_at": "2026-08-03T00:11:18.142Z"
+  }
+},
+{
+  "model": "activity.activity",
+  "pk": 24,
+  "fields": {
+    "user": [
+      "ram@gmail.com"
+    ],
+    "group": 2,
+    "action_type": "member_added",
+    "reference_id": 12,
+    "description": "Ram Shrestha added Xtha Sahel to the group.",
+    "created_at": "2026-08-03T00:15:17.591Z"
+  }
+},
+{
+  "model": "activity.activity",
+  "pk": 25,
+  "fields": {
+    "user": [
+      "ram@gmail.com"
+    ],
+    "group": 2,
+    "action_type": "member_added",
+    "reference_id": 13,
+    "description": "Ram Shrestha added Sahel Shrestha to the group.",
+    "created_at": "2026-08-03T00:15:24.686Z"
+  }
+},
+{
+  "model": "activity.activity",
+  "pk": 26,
+  "fields": {
+    "user": [
+      "ram@gmail.com"
+    ],
+    "group": 2,
+    "action_type": "member_added",
+    "reference_id": 14,
+    "description": "Ram Shrestha added Shyam Shrestha to the group.",
+    "created_at": "2026-08-03T00:15:31.500Z"
+  }
+},
+{
+  "model": "activity.activity",
+  "pk": 27,
+  "fields": {
+    "user": [
+      "ram@gmail.com"
+    ],
+    "group": 2,
+    "action_type": "member_removed",
+    "reference_id": 13,
+    "description": "Ram Shrestha removed Sahel Shrestha from the group.",
+    "created_at": "2026-08-03T00:16:15.896Z"
+  }
+},
+{
+  "model": "activity.activity",
+  "pk": 28,
+  "fields": {
+    "user": [
+      "ram@gmail.com"
+    ],
+    "group": 2,
+    "action_type": "expense_created",
+    "reference_id": 10,
+    "description": "Ram Shrestha added expense 'Monthly rent': $4500.00",
+    "created_at": "2026-08-03T00:16:44.327Z"
+  }
+},
+{
+  "model": "activity.activity",
+  "pk": 29,
+  "fields": {
+    "user": [
+      "ram@gmail.com"
+    ],
+    "group": 2,
+    "action_type": "expense_created",
+    "reference_id": 11,
+    "description": "Ram Shrestha added expense 'Electricity bill': $900.00",
+    "created_at": "2026-08-03T00:17:08.353Z"
+  }
+},
+{
+  "model": "activity.activity",
+  "pk": 30,
+  "fields": {
+    "user": [
+      "ram@gmail.com"
+    ],
+    "group": 2,
+    "action_type": "expense_created",
+    "reference_id": 12,
+    "description": "Ram Shrestha added expense 'Internet + Groceries': $2000.00",
+    "created_at": "2026-08-03T00:18:03.007Z"
+  }
+},
+{
+  "model": "activity.activity",
+  "pk": 31,
+  "fields": {
+    "user": [
+      "ram@gmail.com"
+    ],
+    "group": 2,
+    "action_type": "expense_created",
+    "reference_id": 13,
+    "description": "Ram Shrestha added expense 'Water bill - percentage': $600.00",
+    "created_at": "2026-08-03T00:19:42.878Z"
+  }
+},
+{
+  "model": "activity.activity",
+  "pk": 32,
+  "fields": {
+    "user": [
+      "ram@gmail.com"
+    ],
+    "group": 2,
+    "action_type": "settlement_record",
+    "reference_id": 3,
+    "description": "Ram Shrestha paid to 'Xtha Sahel': $1000.00",
+    "created_at": "2026-08-03T00:20:45.423Z"
+  }
+},
+{
+  "model": "activity.activity",
+  "pk": 33,
+  "fields": {
+    "user": [
+      "shyam@gmail.com"
+    ],
+    "group": 4,
+    "action_type": "member_added",
+    "reference_id": 15,
+    "description": "Shyam Shrestha added Sahel Shrestha to the group.",
+    "created_at": "2026-08-03T00:35:45.160Z"
+  }
+},
+{
+  "model": "activity.activity",
+  "pk": 34,
+  "fields": {
+    "user": [
+      "shyam@gmail.com"
+    ],
+    "group": 4,
+    "action_type": "member_added",
+    "reference_id": 16,
+    "description": "Shyam Shrestha added Ram Shrestha to the group.",
+    "created_at": "2026-08-03T00:35:51.036Z"
+  }
+},
+{
+  "model": "activity.activity",
+  "pk": 35,
+  "fields": {
+    "user": [
+      "ram@gmail.com"
+    ],
+    "group": 4,
+    "action_type": "expense_created",
+    "reference_id": 14,
+    "description": "Ram Shrestha added expense 'Flight booking': $10000.00",
+    "created_at": "2026-08-03T00:37:08.424Z"
+  }
+},
+{
+  "model": "activity.activity",
+  "pk": 36,
+  "fields": {
+    "user": [
+      "sahelstha2061@gmail.com"
+    ],
+    "group": 4,
+    "action_type": "expense_created",
+    "reference_id": 15,
+    "description": "Sahel Shrestha added expense 'Hotel': $9000.00",
+    "created_at": "2026-08-03T00:39:00.571Z"
+  }
+},
+{
+  "model": "activity.activity",
+  "pk": 37,
+  "fields": {
+    "user": [
+      "shyam@gmail.com"
+    ],
+    "group": 4,
+    "action_type": "expense_created",
+    "reference_id": 16,
+    "description": "Shyam Shrestha added expense 'Water sports': $4500.00",
+    "created_at": "2026-08-03T00:40:17.390Z"
+  }
+},
+{
+  "model": "activity.activity",
+  "pk": 38,
+  "fields": {
+    "user": [
+      "ram@gmail.com"
+    ],
+    "group": 4,
+    "action_type": "expense_created",
+    "reference_id": 17,
+    "description": "Ram Shrestha added expense 'Beach dinner': $2400.00",
+    "created_at": "2026-08-03T00:48:31.231Z"
+  }
+},
+{
+  "model": "activity.activity",
+  "pk": 39,
+  "fields": {
+    "user": [
+      "sahelstha2061@gmail.com"
+    ],
+    "group": 4,
+    "action_type": "expense_created",
+    "reference_id": 18,
+    "description": "Sahel Shrestha added expense 'Souvenirs': $1800.00",
+    "created_at": "2026-08-03T00:50:53.460Z"
+  }
+},
+{
+  "model": "activity.activity",
+  "pk": 40,
+  "fields": {
+    "user": [
+      "shyam@gmail.com"
+    ],
+    "group": 4,
+    "action_type": "settlement_record",
+    "reference_id": 4,
+    "description": "Shyam Shrestha paid to 'Ram Shrestha': $3000.00",
+    "created_at": "2026-08-03T00:51:42.785Z"
+  }
+},
+{
+  "model": "activity.activity",
+  "pk": 41,
+  "fields": {
+    "user": [
+      "ram@gmail.com"
+    ],
+    "group": 4,
+    "action_type": "settlement_record",
+    "reference_id": 5,
+    "description": "Ram Shrestha paid to 'Sahel Shrestha': $233.94",
+    "created_at": "2026-08-03T00:53:42.617Z"
+  }
+},
+{
+  "model": "activity.activity",
+  "pk": 42,
+  "fields": {
+    "user": [
+      "sahel.xtha@gmail.com"
+    ],
+    "group": 3,
+    "action_type": "member_added",
+    "reference_id": 17,
+    "description": "Xtha Sahel added Sahel Shrestha to the group.",
+    "created_at": "2026-08-03T04:50:47.023Z"
+  }
+}
+]
